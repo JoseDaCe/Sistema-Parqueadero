@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.parking.controller.VehiculosActivosController"
+            stylesheets="@/com/parking/css/styles.css">
+
+    
+    <top>
+        <Label text="Vehículos Activos"
+               style="-fx-padding: 15;" 
+               styleClass="title"
+               BorderPane.alignment="CENTER"/>
+    </top>
+    
+    <center>
+        <VBox spacing="15" styleClass="card_tabla">
+            <HBox spacing="10"  >
+                <TextField fx:id="txtPlaca"
+                           promptText="Buscar Placa" 
+                           prefWidth="100"/>
+                <Button text="Buscar" fx:id="btnPlaca" alignment="TOP_LEFT" styleClass="btn-buscar" onAction="#buscarVehiculo" />
+                <Label fx:id="lblMensaje" style="-fx-text-fill:red; -fx-padding: 10;"  />
+            </HBox>
+  
+            <TableView fx:id="tablaVehiculos" styleClass="table-view">
+
+                <columns>
+                    <TableColumn text="Placa" fx:id="colPlaca" />
+                    <TableColumn text="Tipo" fx:id="colTipo" />
+                    <TableColumn text="Hora Ingreso" fx:id="colHoraIngreso" />
+                    <TableColumn text="Acción" fx:id="colAccion" />
+                </columns>
+
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

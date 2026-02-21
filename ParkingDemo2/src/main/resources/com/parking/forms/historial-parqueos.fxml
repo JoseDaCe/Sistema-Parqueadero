@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="com.parking.controller.HistorialParqueosController"
+            stylesheets="@/com/parking/css/styles.css">
+            
+    
+    
+    <top>
+        <Label text="Historial de Parqueos" 
+               style="-fx-padding: 15"
+               styleClass="title"
+               BorderPane.alignment="CENTER"/>
+    </top>
+    
+    <center>
+        <VBox spacing="15" styleClass="card_tabla" >
+            <HBox spacing="10">
+                <TextField fx:id="txtFiltrar"
+                            promptText="Digite Placa"
+                            prefWidth="100" />
+                <Button text="Buscar" fx:id="btnPlaca" styleClass="btn-buscar"
+                        onAction="#filtrarHistorialPorPlaca" />
+                <Label fx:id="lblMensaje" style="-fx-text-fill:red; -fx-padding: 10;"  />
+                
+            </HBox>
+            
+            <TableView fx:id="tablaHistorial" styleClass="table-view" >
+                
+                <columns>
+                    <TableColumn text="Placa" fx:id="colPlaca"/>
+                    <TableColumn text="Tipo" fx:id="colTipo"/>
+                    <TableColumn text="Hora Ingreso" fx:id="colHoraIngreso"/>
+                    <TableColumn text="Hora Salida" fx:id="colHoraSalida"/>
+                    <TableColumn text="Total Pagado" fx:id="colTotalPagar"/>
+                </columns>
+                
+            </TableView>
+            
+        </VBox>
+        
+        
+    </center>
+    
+    
+
+</BorderPane>

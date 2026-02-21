@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+
+
+<StackPane  xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="com.parking.controller.AdminUsuariosController"
+            stylesheets="@/com/parking/css/styles.css">
+    
+    <BorderPane prefWidth="800" prefHeight="500" stylesheets="@/com/parking/css/styles.css">
+       
+        <top>
+            
+            <VBox spacing="10" style="-fx-padding: 20;">
+                
+                <Label text="Administracion de Usuarios"
+                        style="-fx-font-size: 18; -fx-font-weigth: bold;" />
+                
+                <Label text="Creacion de Usuarios" style="-fx-font-size: 14; -fx-padding: 10" />
+                        <HBox spacing="10" >
+                            
+                            <TextField fx:id="txtUsuario"
+                                       promptText="Usuario"/>
+                            
+                            <PasswordField fx:id="txtPassword"
+                                       promptText="Contraseña"/>
+                            
+                            <ComboBox fx:id="cmbRol"
+                              prefWidth="150" />
+                            
+                            <Button text="Crear"
+                            fx:id="btnCrear"
+                            onAction="#crearUsuario"
+                            styleClass="btn-buscar" />
+                            
+                            <Button text="Cancelar"
+                            fx:id="btnCancelar"
+                            onAction="#cancelarEdicion"
+                            styleClass="btnorange" 
+                            visible="false"
+                            managed="false" />
+                            
+                        </HBox>
+                        
+                        <Label fx:id="lblMensaje" />
+            </VBox>
+        </top>
+        
+        <!-- TABLA -->
+        <center>
+            <VBox style="-fx-padding: 20;">
+                <TableView fx:id="tablaUsuarios"
+                           VBox.vgrow="ALWAYS"
+                           styleClass="table-view">
+
+                <columns>
+
+                    <TableColumn fx:id="colId"
+                                 text="ID"
+                                 prefWidth="80"/>
+
+                    <TableColumn fx:id="colUsername"
+                                 text="Usuario"
+                                 prefWidth="200"/>
+
+                    <TableColumn fx:id="colRol"
+                                 text="Rol"
+                                 prefWidth="150"/>
+                    
+                    <TableColumn fx:id="colAccion"
+                                 text="Accion" 
+                                 prefWidth="200" />
+
+                </columns>
+
+            </TableView>
+                
+                
+            </VBox>
+            
+        </center>
+           
+    </BorderPane>
+    
+</StackPane>

@@ -1,0 +1,23 @@
+
+# Compilados
+/target/
+*.class
+
+# NetBeans
+/nbproject/private/
+nb-configuration.xml
+nbactions.xml
+
+# Archivos sensibles
+/src/main/java/com/parking/data/Conexion.java
+/src/main/resources/application.properties
+
+# Logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.swp

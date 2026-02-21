@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane 
+            prefWidth="600" prefHeight="400"
+            xmlns:fx="http://javafx.com/fxml"
+            stylesheets="@/com/parking/css/styles.css"
+            style="-fx-background-color: white"
+            fx:controller="com.parking.controller.LoginController">
+    
+    <VBox spacing="15" alignment="CENTER"
+          AnchorPane.topAnchor="30"
+          AnchorPane.leftAnchor="40"
+          AnchorPane.rightAnchor="40">
+        
+        
+        
+        <VBox alignment="CENTER" styleClass="image-container" spacing="10" >
+            <ImageView fx:id="imgVehiculo"
+                                  fitWidth="100"
+                                  preserveRatio="true"
+                                  smooth="true">
+                <image>
+                    <javafx.scene.image.Image
+                        url="/com/parking/images/logo-parking.jpg"/> 
+                </image>
+            </ImageView>
+            <Label text="Gestión rápida y segura de vehículos"
+                              styleClass="hint-text"/>
+        </VBox>
+    
+    <Label text="Sistema de Parqueadero"
+           style="-fx-font-size: 18px; -fx-font-weigth: bold;" />
+    
+    <TextField fx:id="txtUser"
+               promptText="Usuario"
+               maxWidth="200"/>
+    
+    <PasswordField fx:id="txtPass"
+                   promptText="Contraseña"
+                   maxWidth="200"/>
+
+    <Button text="Iniciar Sesión"
+            onAction="#login"
+            maxWidth="200"
+            styleClass="btn-primary"/>
+
+    <Label fx:id="lblMensaje"
+           style="-fx-text-fill:red;" />
+    
+    
+</VBox>
+    
+    
+</AnchorPane>
+
+
+

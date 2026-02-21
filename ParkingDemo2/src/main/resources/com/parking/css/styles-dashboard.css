@@ -1,0 +1,41 @@
+
+
+.menu-usuario .menu-item {
+     -fx-pref-width: 160px;
+     -fx-text-fill: black;
+}
+
+.menu-usuario .context-menu {
+    -fx-min-width: 185px;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #15803d;
+    -fx-border-width: 1;
+}
+
+.menu-usuario .menu {
+    -fx-background-color: #006B72; /* verde */
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 4 14 4 14;
+}
+
+.menu-usuario .menu:hover {
+    -fx-background-color: #00575C;
+}
+
+.menu-usuario .label {
+    -fx-text-fill: white;
+}   
+    
+
+.menu-usuario .menu-item {
+    -fx-pref-width: 180px;
+    -fx-text-fill: #111827;  /* 🔥 Texto oscuro */
+}
+
+/* Hover */
+.menu-usuario .menu-item:focused {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #15803d;
+}
+

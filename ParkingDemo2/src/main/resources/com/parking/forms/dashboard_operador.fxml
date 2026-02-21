@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="root"
+            prefWidth="900" prefHeight="550"
+            xmlns:fx="http://javafx.com/fxml"
+            stylesheets="@/com/parking/css/styles-dashboard.css"
+            fx:controller="com.parking.controller.DashboardOperadorController">
+    
+    <top>
+        <HBox >
+        <MenuBar fx:id="menuBarPrincipal" HBox.hgrow="ALWAYS">
+            <Menu text="Sitema">
+                <MenuItem text="Inicio" onAction="#showHome"/>
+            </Menu>
+            
+            <Menu text="Funciones">
+                <MenuItem text="Ingreso de Vehiculo" onAction="#openIngreso"/>
+                <MenuItem text="Salida de Vehiculo" onAction="#openSalida"/>
+                
+            </Menu>
+            
+            <Menu text="Usuarios">
+                <MenuItem text="Configuracion" onAction="#openConfigUsuario" />
+                <SeparatorMenuItem/>
+                
+                
+            </Menu>
+            
+        </MenuBar>
+        <MenuBar styleClass="menu-usuario">
+            <Menu fx:id="menuUsuarioSesion" >
+                
+                <MenuItem text="Cerrar Sesion" onAction="#logout" style="-fx-text-fill:#111827" />
+                
+            </Menu>           
+        </MenuBar>
+        </HBox>
+    </top>
+    
+    <center>
+        <StackPane fx:id="contentArea">
+            <Label text="Bienvenidos al Sistema de Parking" 
+                   style="-fx-font-size:18px;"  />
+            
+        </StackPane>
+    </center>
+    
+</BorderPane>

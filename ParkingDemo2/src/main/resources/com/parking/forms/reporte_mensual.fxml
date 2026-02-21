@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="TOP_CENTER"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      stylesheets="@/com/parking/css/styles.css"
+      styleClass="reporte-form"
+      fx:controller="com.parking.controller.ReporteMensualController">
+
+    <Label text="Reporte Mensual"
+           style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 15" />
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Mes:"/>
+        <ComboBox fx:id="cmbMes"/>
+
+        <Label text="Año:"/>
+        <ComboBox fx:id="cmbAnio"/>
+
+        <Button text="Generar Reporte" onAction="#generarReporteMensual" styleClass="btn-buscar"/>
+        <Button text="Exportar a PDF" onAction="#exportarPDFMensual" styleClass="btn-buscar"/>
+    </HBox>
+
+    <GridPane hgap="10" vgap="10" alignment="CENTER" style="-fx-padding: 15" >
+
+        <Label text="Vehículos:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Label fx:id="lblVehiculos" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Carros:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Label fx:id="lblCarros" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Motos:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="lblMotos" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Total recaudado:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Label fx:id="lblTotal" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    </GridPane>
+
+</VBox>
